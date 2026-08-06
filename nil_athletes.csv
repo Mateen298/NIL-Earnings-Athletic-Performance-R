@@ -1,0 +1,541 @@
+athlete_id,sport,position,is_skill_position,points_per_game,touchdowns_season,social_followers,nil_deal_value_usd
+A1000,Football,WR,1,5.0,4,54574,73070
+A1001,Women's Basketball,Guard,1,13.4,0,32424,34800
+A1002,Women's Basketball,Forward,1,18.3,0,7912,28830
+A1003,Football,DB,0,9.5,3,33113,34470
+A1004,Football,LB,0,9.1,3,20024,23010
+A1005,Volleyball,Athlete,0,9.0,0,8165,28520
+A1006,Football,RB,1,12.8,4,58853,79740
+A1007,Football,DL,0,8.8,5,19159,18900
+A1008,Volleyball,Athlete,0,14.6,0,3768,33540
+A1009,Baseball,Pitcher,1,13.8,0,52220,30630
+A1010,Men's Basketball,Guard,1,14.1,0,7224,36240
+A1011,Women's Basketball,Guard,1,16.6,0,21772,36030
+A1012,Baseball,Catcher,0,12.2,0,1386,32930
+A1013,Football,WR,1,12.9,3,9806,59670
+A1014,Football,RB,1,22.6,8,2938,51460
+A1015,Softball,Catcher,0,11.7,0,2837,29970
+A1016,Baseball,Pitcher,1,16.8,0,838,14200
+A1017,Women's Basketball,Center,0,12.3,0,162889,38980
+A1018,Track & Field,Athlete,0,9.3,0,8260,19070
+A1019,Women's Basketball,Guard,1,9.3,0,13678,39810
+A1020,Soccer,Athlete,0,7.1,0,42363,28620
+A1021,Football,DL,0,12.1,7,8561,22530
+A1022,Women's Basketball,Guard,1,8.4,0,19549,32440
+A1023,Women's Basketball,Guard,1,9.5,0,1713,16960
+A1024,Men's Basketball,Forward,1,19.3,0,12939,22040
+A1025,Women's Basketball,Center,0,11.2,0,5851,33590
+A1026,Football,DL,0,18.8,2,19207,20310
+A1027,Track & Field,Athlete,0,13.6,0,12675,19920
+A1028,Track & Field,Athlete,0,17.2,0,1653,18210
+A1029,Football,OL,0,8.3,4,901,13700
+A1030,Men's Basketball,Center,0,12.9,0,2676,11570
+A1031,Football,DL,0,27.8,7,26099,33490
+A1032,Football,LB,0,16.9,6,17391,29160
+A1033,Volleyball,Athlete,0,18.0,0,16899,27260
+A1034,Men's Basketball,Guard,1,13.4,0,724,29190
+A1035,Football,DL,0,17.1,5,500,13280
+A1036,Baseball,Infield,0,5.0,0,4441,13690
+A1037,Football,TE,0,6.9,4,6481,34840
+A1038,Volleyball,Athlete,0,14.5,0,4556,25790
+A1039,Football,DB,0,16.9,2,15824,33940
+A1040,Football,QB,1,9.5,4,7985,73890
+A1041,Football,QB,1,10.8,7,2133,67080
+A1042,Men's Basketball,Guard,1,9.8,0,3175,29750
+A1043,Men's Basketball,Forward,1,10.8,0,11998,28970
+A1044,Volleyball,Athlete,0,4.7,0,10944,10200
+A1045,Baseball,Outfield,1,3.4,0,9038,24330
+A1046,Men's Basketball,Center,0,11.5,0,189670,40310
+A1047,Football,OL,0,1.5,5,7069,11760
+A1048,Football,DL,0,6.1,4,11625,21480
+A1049,Soccer,Athlete,0,8.0,0,2723,15730
+A1050,Men's Basketball,Forward,1,5.6,0,6230,26570
+A1051,Baseball,Outfield,1,13.3,0,19634,24630
+A1052,Football,LB,0,9.2,7,20750,25520
+A1053,Football,WR,1,11.4,2,8087,53150
+A1054,Track & Field,Athlete,0,5.8,0,16576,28490
+A1055,Women's Basketball,Guard,1,7.4,0,10652,30990
+A1056,Football,OL,0,15.0,4,858,15070
+A1057,Football,RB,1,14.1,8,500,24000
+A1058,Football,OL,0,9.1,7,199690,24050
+A1059,Football,DB,0,14.0,2,29149,28290
+A1060,Football,QB,1,13.0,4,9193,76350
+A1061,Track & Field,Athlete,0,12.8,0,1033,16360
+A1062,Men's Basketball,Forward,1,21.4,0,1885,23510
+A1063,Football,DB,0,9.4,2,57681,32320
+A1064,Softball,Pitcher,1,14.4,0,500,18240
+A1065,Football,RB,1,14.4,2,6492,53350
+A1066,Football,TE,0,10.4,4,30611,30770
+A1067,Women's Basketball,Guard,1,4.8,0,11922,36980
+A1068,Volleyball,Athlete,0,16.0,0,26402,32760
+A1069,Football,OL,0,13.4,4,8344,22030
+A1070,Track & Field,Athlete,0,12.1,0,222234,36550
+A1071,Football,WR,1,11.9,2,2600,42680
+A1072,Football,DB,0,11.9,5,1684,22070
+A1073,Football,LB,0,6.4,1,14141,19470
+A1074,Football,DL,0,13.5,3,63478,18010
+A1075,Softball,Pitcher,1,1.0,0,9203,27100
+A1076,Women's Basketball,Guard,1,11.6,0,38704,35960
+A1077,Track & Field,Athlete,0,2.8,0,4963,15330
+A1078,Football,WR,1,9.6,3,2119,43020
+A1079,Football,RB,1,16.0,2,61077,54060
+A1080,Football,WR,1,10.2,2,76063,70650
+A1081,Soccer,Athlete,0,8.8,0,72625,23780
+A1082,Volleyball,Athlete,0,14.8,0,5598,34090
+A1083,Men's Basketball,Guard,1,10.1,0,2204,24810
+A1084,Men's Basketball,Guard,1,9.3,0,2164,29930
+A1085,Football,RB,1,9.3,5,7390,41060
+A1086,Softball,Infield,0,20.8,0,21102,33260
+A1087,Football,LB,0,15.7,5,19185,28680
+A1088,Football,DB,0,14.6,5,1533,27160
+A1089,Men's Basketball,Guard,1,4.5,0,12755,34780
+A1090,Football,WR,1,15.4,3,10127,44020
+A1091,Track & Field,Athlete,0,3.9,0,11127,29690
+A1092,Softball,Pitcher,1,14.5,0,9596,22960
+A1093,Women's Basketball,Guard,1,5.0,0,7612,35730
+A1094,Baseball,Infield,0,23.4,0,21402,31840
+A1095,Baseball,Outfield,1,1.6,0,11671,20960
+A1096,Softball,Outfield,1,19.0,0,13266,38990
+A1097,Volleyball,Athlete,0,16.5,0,4031,23440
+A1098,Football,RB,1,1.0,3,16556,39990
+A1099,Baseball,Pitcher,1,10.2,0,8454,25470
+A1100,Football,WR,1,20.3,4,632,52000
+A1101,Men's Basketball,Guard,1,18.5,0,18558,27630
+A1102,Softball,Infield,0,1.7,0,7019,15020
+A1103,Volleyball,Athlete,0,8.5,0,32996,39790
+A1104,Softball,Outfield,1,4.6,0,8016,23120
+A1105,Football,WR,1,5.5,0,8738,52060
+A1106,Men's Basketball,Guard,1,7.8,0,13032,33450
+A1107,Football,OL,0,22.7,3,9745,20860
+A1108,Soccer,Athlete,0,12.4,0,5535,28330
+A1109,Football,LB,0,10.3,3,961,3010
+A1110,Football,DB,0,9.6,2,108607,29670
+A1111,Men's Basketball,Center,0,15.6,0,1271,25540
+A1112,Football,WR,1,15.8,5,6348,53520
+A1113,Track & Field,Athlete,0,6.1,0,23134,37400
+A1114,Baseball,Pitcher,1,20.4,0,16220,37540
+A1115,Football,LB,0,5.1,5,20690,20220
+A1116,Women's Basketball,Forward,1,10.0,0,26901,37770
+A1117,Football,DL,0,14.3,4,51143,29110
+A1118,Women's Basketball,Center,0,21.9,0,14566,26090
+A1119,Football,LB,0,9.5,4,433061,39820
+A1120,Football,OL,0,13.3,4,2650,10760
+A1121,Football,OL,0,19.4,5,13300,17000
+A1122,Women's Basketball,Guard,1,15.3,0,6191,31200
+A1123,Baseball,Infield,0,18.4,0,4872,27730
+A1124,Men's Basketball,Guard,1,17.8,0,14377,36810
+A1125,Baseball,Infield,0,13.2,0,65888,34270
+A1126,Men's Basketball,Guard,1,15.4,0,3931,43290
+A1127,Football,QB,1,17.1,3,3927,67910
+A1128,Football,DL,0,11.4,3,25383,12440
+A1129,Men's Basketball,Forward,1,21.2,0,20074,40550
+A1130,Volleyball,Athlete,0,0.0,0,126131,32060
+A1131,Football,OL,0,6.1,6,37655,14450
+A1132,Football,RB,1,20.3,7,13339,80040
+A1133,Women's Basketball,Guard,1,14.2,0,6449,26040
+A1134,Soccer,Athlete,0,7.7,0,13093,16280
+A1135,Volleyball,Athlete,0,13.9,0,7881,27500
+A1136,Baseball,Pitcher,1,18.1,0,1678,30270
+A1137,Football,LB,0,8.3,4,10003,36170
+A1138,Track & Field,Athlete,0,16.2,0,7882,16500
+A1139,Baseball,Outfield,1,10.9,0,7315,21920
+A1140,Football,OL,0,10.9,7,5664,15770
+A1141,Men's Basketball,Center,0,11.2,0,89062,30850
+A1142,Football,RB,1,18.3,8,24468,67920
+A1143,Track & Field,Athlete,0,4.9,0,33453,23180
+A1144,Baseball,Outfield,1,9.4,0,4491,17780
+A1145,Track & Field,Athlete,0,15.6,0,2619,18550
+A1146,Softball,Pitcher,1,4.3,0,6851,31350
+A1147,Football,LB,0,2.1,5,13592,28270
+A1148,Softball,Pitcher,1,15.0,0,6317,26530
+A1149,Football,LB,0,11.6,7,7748,29800
+A1150,Football,LB,0,10.7,8,34539,34800
+A1151,Men's Basketball,Guard,1,12.5,0,14603,29900
+A1152,Women's Basketball,Guard,1,5.8,0,2753,21900
+A1153,Football,OL,0,29.1,2,5673,17320
+A1154,Women's Basketball,Forward,1,5.7,0,4209,42580
+A1155,Women's Basketball,Guard,1,9.0,0,12521,32070
+A1156,Football,WR,1,3.1,2,2170,32250
+A1157,Baseball,Pitcher,1,9.1,0,7844,28320
+A1158,Men's Basketball,Center,0,20.8,0,24353,28420
+A1159,Softball,Catcher,0,11.7,0,10273,32150
+A1160,Football,DB,0,15.2,5,3016,12680
+A1161,Softball,Outfield,1,8.7,0,4441,20300
+A1162,Men's Basketball,Center,0,22.5,0,11633,34540
+A1163,Women's Basketball,Guard,1,12.6,0,18545,36410
+A1164,Baseball,Pitcher,1,4.1,0,29383,32880
+A1165,Women's Basketball,Forward,1,16.2,0,8194,36320
+A1166,Football,TE,0,9.4,6,1785,17780
+A1167,Soccer,Athlete,0,15.3,0,63100,35810
+A1168,Football,DL,0,12.5,3,14577,13970
+A1169,Men's Basketball,Guard,1,13.2,0,16779,25920
+A1170,Women's Basketball,Forward,1,12.4,0,14723,35950
+A1171,Football,OL,0,6.2,3,2568,9010
+A1172,Football,RB,1,2.6,5,6534,44460
+A1173,Softball,Outfield,1,17.5,0,13827,38240
+A1174,Softball,Infield,0,10.8,0,37889,23720
+A1175,Baseball,Pitcher,1,13.3,0,10702,35690
+A1176,Volleyball,Athlete,0,8.8,0,500,26070
+A1177,Softball,Pitcher,1,0.0,0,7231,24590
+A1178,Football,DB,0,4.0,4,15653,30990
+A1179,Baseball,Infield,0,20.0,0,53212,39280
+A1180,Men's Basketball,Guard,1,6.9,0,24952,25380
+A1181,Softball,Outfield,1,9.3,0,252021,34660
+A1182,Men's Basketball,Guard,1,2.8,0,63047,35280
+A1183,Football,DL,0,8.4,5,57065,14040
+A1184,Track & Field,Athlete,0,9.4,0,33712,29380
+A1185,Baseball,Pitcher,1,10.3,0,1640,25190
+A1186,Softball,Pitcher,1,11.2,0,29767,38100
+A1187,Women's Basketball,Guard,1,7.8,0,21575,35560
+A1188,Softball,Infield,0,8.2,0,4994,29330
+A1189,Men's Basketball,Guard,1,11.5,0,21218,32050
+A1190,Women's Basketball,Guard,1,13.5,0,17042,42120
+A1191,Football,DL,0,10.7,3,5407,17390
+A1192,Women's Basketball,Forward,1,22.1,0,8430,37370
+A1193,Track & Field,Athlete,0,12.8,0,7028,23280
+A1194,Baseball,Infield,0,12.6,0,13354,32450
+A1195,Track & Field,Athlete,0,7.7,0,5699,17040
+A1196,Women's Basketball,Guard,1,17.8,0,20098,40470
+A1197,Volleyball,Athlete,0,5.4,0,818,20030
+A1198,Football,OL,0,1.9,8,6860,13780
+A1199,Track & Field,Athlete,0,5.7,0,1107,8760
+A1200,Men's Basketball,Forward,1,15.3,0,5282,25390
+A1201,Football,OL,0,4.7,8,19380,18660
+A1202,Women's Basketball,Center,0,19.3,0,10179,30180
+A1203,Men's Basketball,Forward,1,11.4,0,8571,35860
+A1204,Men's Basketball,Guard,1,2.5,0,10823,39830
+A1205,Track & Field,Athlete,0,10.2,0,76141,42500
+A1206,Football,RB,1,22.3,2,2349,49710
+A1207,Women's Basketball,Center,0,6.4,0,31383,25500
+A1208,Men's Basketball,Forward,1,3.7,0,1385,13390
+A1209,Women's Basketball,Forward,1,14.6,0,5390,34860
+A1210,Women's Basketball,Guard,1,19.4,0,12242,37870
+A1211,Football,DB,0,17.7,5,3270,24080
+A1212,Women's Basketball,Center,0,9.6,0,12921,24500
+A1213,Track & Field,Athlete,0,12.7,0,25522,28540
+A1214,Football,RB,1,13.5,2,2096,18460
+A1215,Football,OL,0,18.6,3,8950,16600
+A1216,Football,LB,0,24.5,2,6066,27140
+A1217,Men's Basketball,Guard,1,10.9,0,794,20310
+A1218,Soccer,Athlete,0,19.4,0,7760,20470
+A1219,Football,DB,0,9.5,3,3508,21560
+A1220,Soccer,Athlete,0,15.1,0,56433,36100
+A1221,Women's Basketball,Guard,1,6.0,0,3170,35680
+A1222,Football,OL,0,7.0,4,90157,23660
+A1223,Men's Basketball,Forward,1,14.1,0,4946,32910
+A1224,Football,QB,1,6.2,2,122956,106600
+A1225,Baseball,Pitcher,1,16.9,0,19954,27620
+A1226,Women's Basketball,Forward,1,8.3,0,17854,29450
+A1227,Football,RB,1,12.0,1,28209,42300
+A1228,Football,LB,0,11.1,4,31984,28330
+A1229,Track & Field,Athlete,0,9.6,0,61345,38060
+A1230,Softball,Outfield,1,12.4,0,94138,46600
+A1231,Men's Basketball,Forward,1,18.0,0,6306,37160
+A1232,Men's Basketball,Guard,1,30.2,0,1948,31450
+A1233,Softball,Catcher,0,4.4,0,500,17020
+A1234,Soccer,Athlete,0,13.4,0,5982,22160
+A1235,Football,OL,0,10.5,4,26590,11630
+A1236,Football,LB,0,6.1,3,16185,24900
+A1237,Men's Basketball,Guard,1,13.3,0,11495,32570
+A1238,Women's Basketball,Forward,1,6.3,0,6277,16940
+A1239,Football,DB,0,11.1,2,4307,18640
+A1240,Football,WR,1,19.0,5,6844,39010
+A1241,Football,WR,1,0.0,5,16410,53860
+A1242,Men's Basketball,Guard,1,13.1,0,998,30060
+A1243,Softball,Pitcher,1,14.3,0,25529,31870
+A1244,Women's Basketball,Guard,1,5.8,0,1486,29710
+A1245,Football,LB,0,14.7,2,8056,24680
+A1246,Football,LB,0,13.7,3,4337,18240
+A1247,Men's Basketball,Forward,1,9.5,0,6121,17750
+A1248,Track & Field,Athlete,0,18.8,0,2534,26930
+A1249,Volleyball,Athlete,0,3.7,0,2202,20570
+A1250,Men's Basketball,Center,0,15.4,0,7307,16280
+A1251,Volleyball,Athlete,0,10.2,0,2405,16560
+A1252,Volleyball,Athlete,0,5.2,0,240830,42130
+A1253,Men's Basketball,Guard,1,10.5,0,5725,24100
+A1254,Softball,Infield,0,9.5,0,4187,23450
+A1255,Men's Basketball,Guard,1,16.5,0,4807,18190
+A1256,Football,DB,0,2.6,5,2437,14780
+A1257,Women's Basketball,Guard,1,10.4,0,500,23480
+A1258,Football,WR,1,8.8,3,7035,42440
+A1259,Baseball,Pitcher,1,21.0,0,14687,27230
+A1260,Track & Field,Athlete,0,4.9,0,1388,6660
+A1261,Volleyball,Athlete,0,17.9,0,9877,25060
+A1262,Men's Basketball,Guard,1,1.0,0,2034,11690
+A1263,Football,OL,0,13.6,7,9359,17960
+A1264,Volleyball,Athlete,0,10.7,0,15638,30030
+A1265,Track & Field,Athlete,0,13.8,0,18424,37670
+A1266,Soccer,Athlete,0,7.3,0,17255,23400
+A1267,Women's Basketball,Guard,1,0.0,0,3922,33290
+A1268,Baseball,Outfield,1,2.3,0,30760,35730
+A1269,Men's Basketball,Guard,1,19.4,0,5470,30220
+A1270,Football,RB,1,12.8,2,15437,58000
+A1271,Football,DB,0,6.3,3,24475,35440
+A1272,Softball,Pitcher,1,16.9,0,6593,40520
+A1273,Men's Basketball,Guard,1,7.0,0,1843,27580
+A1274,Baseball,Infield,0,7.1,0,21733,26080
+A1275,Women's Basketball,Center,0,4.2,0,2290,21910
+A1276,Men's Basketball,Guard,1,18.6,0,3073,30330
+A1277,Soccer,Athlete,0,23.3,0,2334,24620
+A1278,Football,OL,0,5.7,5,29262,18920
+A1279,Women's Basketball,Forward,1,13.2,0,7913,41880
+A1280,Football,LB,0,17.3,6,525,12750
+A1281,Volleyball,Athlete,0,24.2,0,25431,32780
+A1282,Women's Basketball,Guard,1,0.0,0,144417,30940
+A1283,Men's Basketball,Center,0,12.3,0,101548,39770
+A1284,Football,RB,1,15.3,4,4673,61040
+A1285,Women's Basketball,Forward,1,2.6,0,10812,36580
+A1286,Men's Basketball,Forward,1,13.9,0,18943,32350
+A1287,Football,DL,0,12.6,7,31226,22820
+A1288,Football,LB,0,15.8,4,10225,30460
+A1289,Men's Basketball,Center,0,7.9,0,2355,19390
+A1290,Women's Basketball,Guard,1,13.9,0,26060,37560
+A1291,Women's Basketball,Forward,1,7.8,0,21734,34120
+A1292,Volleyball,Athlete,0,15.1,0,1731,21230
+A1293,Volleyball,Athlete,0,12.4,0,6057,22840
+A1294,Volleyball,Athlete,0,9.2,0,13848,28330
+A1295,Softball,Infield,0,2.9,0,9724,13200
+A1296,Men's Basketball,Forward,1,21.3,0,19294,34650
+A1297,Women's Basketball,Forward,1,18.1,0,27444,29370
+A1298,Men's Basketball,Forward,1,16.7,0,19727,35140
+A1299,Men's Basketball,Guard,1,7.4,0,8400,24650
+A1300,Football,LB,0,9.3,5,1688,22300
+A1301,Softball,Pitcher,1,21.4,0,21708,45360
+A1302,Football,DB,0,15.9,3,60261,26570
+A1303,Football,DB,0,6.3,4,127144,29690
+A1304,Men's Basketball,Guard,1,11.7,0,9331,33010
+A1305,Baseball,Infield,0,12.3,0,9300,33950
+A1306,Men's Basketball,Forward,1,10.2,0,63867,42710
+A1307,Men's Basketball,Guard,1,5.8,0,63228,39100
+A1308,Baseball,Pitcher,1,19.0,0,15161,35090
+A1309,Football,WR,1,15.0,4,24587,64010
+A1310,Football,LB,0,10.3,2,3616,21530
+A1311,Women's Basketball,Guard,1,2.0,0,20791,33790
+A1312,Women's Basketball,Guard,1,8.0,0,3323,26630
+A1313,Track & Field,Athlete,0,11.4,0,8052,20800
+A1314,Men's Basketball,Guard,1,16.7,0,8285,22540
+A1315,Softball,Infield,0,9.3,0,5285,16760
+A1316,Football,QB,1,18.1,4,624,64470
+A1317,Football,DL,0,12.3,5,3319,11780
+A1318,Women's Basketball,Guard,1,7.0,0,14987,33180
+A1319,Football,LB,0,0.0,4,8978,14040
+A1320,Football,RB,1,4.5,5,5824,45400
+A1321,Football,LB,0,2.6,4,16965,26060
+A1322,Men's Basketball,Guard,1,10.6,0,23788,39210
+A1323,Men's Basketball,Guard,1,13.5,0,29242,37560
+A1324,Women's Basketball,Forward,1,19.9,0,3400,37220
+A1325,Volleyball,Athlete,0,11.4,0,9977,21570
+A1326,Men's Basketball,Forward,1,4.6,0,6281,22250
+A1327,Football,LB,0,25.6,5,3094,32010
+A1328,Women's Basketball,Forward,1,13.4,0,1384,18800
+A1329,Football,RB,1,10.0,7,8527,55170
+A1330,Men's Basketball,Guard,1,10.0,0,3114,15590
+A1331,Football,RB,1,3.4,6,159211,78880
+A1332,Men's Basketball,Guard,1,15.4,0,8520,36260
+A1333,Football,LB,0,13.8,3,7233,19950
+A1334,Women's Basketball,Guard,1,21.1,0,5775,21810
+A1335,Baseball,Pitcher,1,18.2,0,110921,44460
+A1336,Softball,Pitcher,1,16.8,0,2846,29770
+A1337,Soccer,Athlete,0,19.1,0,7855,33970
+A1338,Men's Basketball,Forward,1,9.9,0,3560,37800
+A1339,Baseball,Pitcher,1,8.9,0,8235,30940
+A1340,Men's Basketball,Forward,1,11.3,0,9244,29480
+A1341,Football,OL,0,4.1,5,40411,17660
+A1342,Volleyball,Athlete,0,10.7,0,1536,15760
+A1343,Softball,Outfield,1,9.6,0,9424,21990
+A1344,Volleyball,Athlete,0,15.6,0,79188,29260
+A1345,Track & Field,Athlete,0,11.5,0,4991,21930
+A1346,Volleyball,Athlete,0,0.2,0,7688,10210
+A1347,Football,WR,1,11.8,6,3056,42980
+A1348,Football,TE,0,20.1,5,500,32290
+A1349,Football,DL,0,0.6,6,8451,13930
+A1350,Men's Basketball,Guard,1,7.1,0,44643,40310
+A1351,Baseball,Outfield,1,11.8,0,5270,35400
+A1352,Men's Basketball,Guard,1,3.7,0,877,18970
+A1353,Women's Basketball,Forward,1,8.4,0,13689,36320
+A1354,Softball,Infield,0,12.0,0,10729,24530
+A1355,Football,WR,1,3.8,4,35545,55280
+A1356,Baseball,Infield,0,13.4,0,31624,29690
+A1357,Football,QB,1,14.1,6,6814,97800
+A1358,Football,DL,0,4.1,8,16282,20410
+A1359,Softball,Outfield,1,11.9,0,933,22460
+A1360,Baseball,Infield,0,18.2,0,41188,30650
+A1361,Men's Basketball,Forward,1,10.7,0,12328,38120
+A1362,Football,LB,0,14.3,3,39686,28610
+A1363,Track & Field,Athlete,0,15.6,0,38541,29370
+A1364,Football,DL,0,10.3,6,6663,21240
+A1365,Football,QB,1,17.6,0,7971,68670
+A1366,Football,RB,1,14.0,8,3104,54430
+A1367,Football,DB,0,5.8,4,659,23290
+A1368,Track & Field,Athlete,0,14.9,0,8154,25980
+A1369,Football,OL,0,16.9,3,11821,21810
+A1370,Soccer,Athlete,0,16.6,0,2359,19800
+A1371,Football,OL,0,7.9,4,24422,15830
+A1372,Football,DB,0,14.5,2,11002,25100
+A1373,Women's Basketball,Guard,1,20.0,0,17458,33010
+A1374,Football,LB,0,13.2,3,3559,19490
+A1375,Men's Basketball,Guard,1,18.9,0,976,22080
+A1376,Football,WR,1,19.6,8,26614,87620
+A1377,Men's Basketball,Forward,1,11.6,0,21422,36670
+A1378,Football,DB,0,15.8,4,8392,26280
+A1379,Football,TE,0,10.1,7,5599,28240
+A1380,Volleyball,Athlete,0,18.2,0,6753,45430
+A1381,Football,RB,1,11.3,2,8102,47030
+A1382,Football,LB,0,8.5,4,4996,29210
+A1383,Baseball,Pitcher,1,11.7,0,708,13870
+A1384,Volleyball,Athlete,0,11.4,0,26834,24630
+A1385,Football,DB,0,14.1,5,1386,28220
+A1386,Men's Basketball,Center,0,14.6,0,6280,17920
+A1387,Baseball,Infield,0,4.9,0,6498,14810
+A1388,Softball,Pitcher,1,7.9,0,13598,30880
+A1389,Women's Basketball,Forward,1,14.0,0,1189,19420
+A1390,Football,DL,0,14.7,5,46539,21690
+A1391,Football,DL,0,12.4,9,22738,23770
+A1392,Softball,Outfield,1,27.7,0,26399,45960
+A1393,Baseball,Outfield,1,18.6,0,50436,41180
+A1394,Volleyball,Athlete,0,11.4,0,3442,22850
+A1395,Softball,Outfield,1,16.3,0,500,29210
+A1396,Men's Basketball,Forward,1,19.9,0,15007,44330
+A1397,Football,DB,0,14.1,3,53693,30530
+A1398,Volleyball,Athlete,0,1.5,0,44226,16390
+A1399,Baseball,Pitcher,1,12.5,0,4870,22740
+A1400,Women's Basketball,Forward,1,12.2,0,8682,37430
+A1401,Baseball,Infield,0,24.7,0,14192,28400
+A1402,Men's Basketball,Center,0,0.9,0,934,8050
+A1403,Men's Basketball,Guard,1,21.2,0,4118,28510
+A1404,Women's Basketball,Center,0,11.0,0,4288,31400
+A1405,Women's Basketball,Guard,1,17.6,0,76907,41730
+A1406,Baseball,Catcher,0,10.2,0,4211,19190
+A1407,Volleyball,Athlete,0,13.1,0,75771,29530
+A1408,Track & Field,Athlete,0,18.8,0,10014,21240
+A1409,Men's Basketball,Center,0,12.5,0,1113,34060
+A1410,Men's Basketball,Guard,1,18.3,0,176101,44660
+A1411,Volleyball,Athlete,0,11.5,0,2788,21220
+A1412,Men's Basketball,Guard,1,9.6,0,22065,31800
+A1413,Track & Field,Athlete,0,10.7,0,90877,40080
+A1414,Football,DL,0,9.0,3,4935,11340
+A1415,Men's Basketball,Center,0,11.3,0,1998,7360
+A1416,Women's Basketball,Forward,1,20.2,0,38299,36120
+A1417,Track & Field,Athlete,0,5.0,0,10775,25350
+A1418,Track & Field,Athlete,0,2.1,0,2007,29360
+A1419,Football,WR,1,12.0,4,2427,50770
+A1420,Women's Basketball,Guard,1,22.2,0,5963,27820
+A1421,Baseball,Pitcher,1,18.4,0,34655,37190
+A1422,Football,DL,0,20.0,4,6814,15880
+A1423,Track & Field,Athlete,0,19.6,0,23176,26680
+A1424,Women's Basketball,Center,0,7.7,0,84840,32880
+A1425,Soccer,Athlete,0,12.8,0,51547,33950
+A1426,Football,DB,0,0.0,2,64141,24090
+A1427,Women's Basketball,Forward,1,8.5,0,49093,43080
+A1428,Men's Basketball,Center,0,15.8,0,1222,18120
+A1429,Baseball,Pitcher,1,2.8,0,48524,35110
+A1430,Women's Basketball,Center,0,0.0,0,15170,19800
+A1431,Women's Basketball,Guard,1,4.3,0,8419,30350
+A1432,Men's Basketball,Guard,1,13.4,0,2416,28920
+A1433,Women's Basketball,Guard,1,19.1,0,1254,29870
+A1434,Men's Basketball,Guard,1,27.7,0,2334,26370
+A1435,Volleyball,Athlete,0,20.7,0,9626,32220
+A1436,Men's Basketball,Forward,1,3.1,0,2148,18930
+A1437,Men's Basketball,Guard,1,0.0,0,3424,23700
+A1438,Football,LB,0,13.1,5,4439,27800
+A1439,Football,WR,1,18.6,5,23541,88050
+A1440,Soccer,Athlete,0,2.5,0,6743,17940
+A1441,Football,OL,0,9.1,1,8187,9970
+A1442,Track & Field,Athlete,0,9.5,0,55497,32200
+A1443,Women's Basketball,Guard,1,12.5,0,6518,37380
+A1444,Soccer,Athlete,0,11.2,0,21569,26250
+A1445,Football,RB,1,15.4,4,2503,69540
+A1446,Volleyball,Athlete,0,18.6,0,15182,18100
+A1447,Softball,Pitcher,1,12.7,0,11560,41430
+A1448,Women's Basketball,Forward,1,16.8,0,12430,41110
+A1449,Baseball,Outfield,1,24.3,0,5397,40130
+A1450,Softball,Outfield,1,6.2,0,2592,19210
+A1451,Men's Basketball,Forward,1,6.1,0,6705,36100
+A1452,Baseball,Outfield,1,15.4,0,5386,37380
+A1453,Football,LB,0,23.5,4,37925,39710
+A1454,Football,TE,0,13.4,5,32214,38210
+A1455,Baseball,Pitcher,1,18.9,0,2074,26360
+A1456,Men's Basketball,Center,0,10.6,0,22370,36010
+A1457,Volleyball,Athlete,0,17.9,0,5304,27240
+A1458,Football,DB,0,8.7,1,17972,23030
+A1459,Track & Field,Athlete,0,16.5,0,5292,19590
+A1460,Soccer,Athlete,0,14.8,0,1460,20610
+A1461,Volleyball,Athlete,0,14.8,0,37091,23470
+A1462,Soccer,Athlete,0,20.7,0,17818,34340
+A1463,Football,LB,0,18.9,6,2011,24850
+A1464,Football,WR,1,8.9,3,846,25040
+A1465,Football,DB,0,17.8,6,4941,30750
+A1466,Men's Basketball,Guard,1,2.3,0,2129,29380
+A1467,Football,TE,0,18.5,5,6166,36220
+A1468,Football,OL,0,29.0,2,22166,15840
+A1469,Football,TE,0,15.7,5,66823,39730
+A1470,Volleyball,Athlete,0,15.6,0,6223,30010
+A1471,Men's Basketball,Forward,1,13.0,0,59311,30990
+A1472,Baseball,Pitcher,1,17.6,0,44965,37110
+A1473,Men's Basketball,Guard,1,9.9,0,5626,35470
+A1474,Softball,Infield,0,16.7,0,1133,16940
+A1475,Track & Field,Athlete,0,11.0,0,30021,25980
+A1476,Men's Basketball,Forward,1,10.1,0,21884,38800
+A1477,Women's Basketball,Guard,1,13.4,0,211376,53690
+A1478,Football,OL,0,12.3,2,63659,20610
+A1479,Football,DL,0,2.3,3,27437,12810
+A1480,Football,OL,0,25.2,3,89137,17730
+A1481,Football,QB,1,13.6,4,2543,76940
+A1482,Men's Basketball,Forward,1,2.6,0,12785,18250
+A1483,Women's Basketball,Guard,1,19.2,0,6971,32110
+A1484,Men's Basketball,Forward,1,12.6,0,95864,46040
+A1485,Men's Basketball,Guard,1,14.0,0,20759,18990
+A1486,Track & Field,Athlete,0,17.0,0,500,14470
+A1487,Football,OL,0,7.4,6,59226,21670
+A1488,Football,DB,0,0.0,7,3070,19010
+A1489,Football,DL,0,12.2,5,27454,22420
+A1490,Track & Field,Athlete,0,14.2,0,5369,26870
+A1491,Baseball,Pitcher,1,18.8,0,13773,41470
+A1492,Softball,Infield,0,8.2,0,22916,43760
+A1493,Soccer,Athlete,0,11.2,0,12926,28150
+A1494,Football,DB,0,15.1,4,2908,18670
+A1495,Volleyball,Athlete,0,10.9,0,62042,26030
+A1496,Football,OL,0,11.3,7,16874,15130
+A1497,Women's Basketball,Forward,1,14.3,0,9860,36540
+A1498,Baseball,Pitcher,1,6.8,0,25257,35350
+A1499,Softball,Infield,0,22.3,0,5031,29220
+A1500,Football,OL,0,7.2,3,117249,20870
+A1501,Men's Basketball,Guard,1,13.0,0,13538,42670
+A1502,Football,RB,1,10.8,1,16265,61030
+A1503,Football,DL,0,8.5,2,15888,20640
+A1504,Soccer,Athlete,0,16.0,0,3090,18170
+A1505,Volleyball,Athlete,0,18.8,0,2200,20000
+A1506,Women's Basketball,Center,0,21.5,0,13435,22070
+A1507,Softball,Infield,0,16.2,0,16024,24870
+A1508,Volleyball,Athlete,0,10.0,0,58335,32240
+A1509,Men's Basketball,Forward,1,17.9,0,18234,28500
+A1510,Soccer,Athlete,0,4.1,0,2461,13370
+A1511,Men's Basketball,Center,0,13.0,0,20111,40790
+A1512,Football,RB,1,15.9,2,29751,57280
+A1513,Women's Basketball,Center,0,16.1,0,37387,22990
+A1514,Women's Basketball,Center,0,5.8,0,15660,17520
+A1515,Baseball,Outfield,1,3.7,0,2073,21910
+A1516,Baseball,Outfield,1,22.7,0,45931,46280
+A1517,Football,OL,0,9.6,3,3918,13070
+A1518,Baseball,Infield,0,2.8,0,21396,30480
+A1519,Volleyball,Athlete,0,5.2,0,1313,17080
+A1520,Baseball,Infield,0,12.7,0,27422,22950
+A1521,Soccer,Athlete,0,19.7,0,3657,30510
+A1522,Women's Basketball,Guard,1,12.6,0,41440,34520
+A1523,Track & Field,Athlete,0,19.8,0,100513,48650
+A1524,Football,LB,0,14.0,5,46396,29000
+A1525,Volleyball,Athlete,0,15.4,0,2221,19950
+A1526,Men's Basketball,Forward,1,18.5,0,2970,25730
+A1527,Track & Field,Athlete,0,10.3,0,3266,18910
+A1528,Men's Basketball,Forward,1,14.3,0,23970,38500
+A1529,Baseball,Outfield,1,10.2,0,15869,31550
+A1530,Track & Field,Athlete,0,8.7,0,12439,32380
+A1531,Baseball,Infield,0,16.5,0,15132,31270
+A1532,Women's Basketball,Center,0,7.6,0,21500,36540
+A1533,Soccer,Athlete,0,13.0,0,23592,29650
+A1534,Football,OL,0,7.8,1,90953,22870
+A1535,Football,WR,1,12.0,3,9396,71150
+A1536,Women's Basketball,Forward,1,9.3,0,13160,30810
+A1537,Soccer,Athlete,0,19.1,0,904,33970
+A1538,Baseball,Pitcher,1,13.0,0,1804,34340
+A1539,Football,WR,1,12.9,2,4090,57600
